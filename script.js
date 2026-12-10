@@ -110,7 +110,7 @@
         title: "获奖经历",
         items: [
           { logo: "CUMCM", org: "2026 高教杯全国大学生数学建模竞赛（CUMCM）", title: "省部级一等奖 · 队长", range: "2026.09" },
-          { logo: "CUMCM", org: "高教杯全国大学生数学建模竞赛（CUMCM）", title: "省部级一等奖 · 队长", range: "2025.09" },
+          { logo: "CUMCM", org: "2025 高教杯全国大学生数学建模竞赛（CUMCM）", title: "省部级一等奖 · 队长", range: "2025.09" },
           { logo: "IC", org: "第十届全国大学生集成电路创新创业大赛", title: "省部级二等奖 · 队长", range: "2026.08" },
           { logo: "HSC", org: "2026 华数杯数学建模竞赛", title: "国家级一等奖 · 队长", range: "2026.08" },
           { logo: "HSC", org: "2025 华数杯数学建模竞赛", title: "国家级二等奖 · 队长", range: "2025.08" }
