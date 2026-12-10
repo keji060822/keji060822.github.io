@@ -71,7 +71,7 @@ window.paperDetails = {
     zh: {
       title: "2FeFET TCAM 位单元中的畴密度依赖：搜索失效分析与设计优化",
       authors: "柯毅成等",
-      venue: "IEEE Transactions on Device and Materials Reliability · Early Access · 2026",
+      venue: "IEEE Transactions on Device and Materials Reliability · 26(3) · Sep. 2026",
       abstract: "本文建立 FeFET 畴密度到 2FeFET-TCAM 搜索可靠性的跨尺度分析。基于 NLS-FeFET 紧凑模型和阵列级 Monte Carlo 仿真，研究畴密度离散性对阈值波动、存储窗口和搜索失效的影响。结果表明，畴密度增加可显著降低阈值变异与窗口损失；当畴密度低于约 100/μm² 时，搜索失效概率可超过 80%，而高于约 700/μm² 时更稳健。",
       keywords: ["FeFET", "TCAM", "畴密度", "Monte Carlo"],
       highlights: [
@@ -83,7 +83,7 @@ window.paperDetails = {
     en: {
       title: "Domain Density Dependence in 2FeFET-Based TCAM Bit-Cell: Search Failure Analysis and Design Optimization",
       authors: "Yicheng Ke et al.",
-      venue: "IEEE Transactions on Device and Materials Reliability · Early Access · 2026",
+      venue: "IEEE Transactions on Device and Materials Reliability · 26(3) · Sep. 2026",
       abstract: "This work builds a cross-scale path from FeFET domain density to 2FeFET-TCAM search reliability. An NLS-FeFET compact model and array-level Monte Carlo simulations quantify the impact on threshold variation, memory window, and search failure. Search failure can exceed 80% below roughly 100/μm², while densities above roughly 700/μm² provide a robust design region.",
       keywords: ["FeFET", "TCAM", "Domain density", "Monte Carlo"],
       highlights: [
